@@ -1,0 +1,6 @@
+Model,Val ROC-AUC,Threshold,Accuracy,Precision,Recall,F1,ROC-AUC
+Logistic Regression,0.943,0.407,0.866,0.717,0.969,0.824,0.947
+Random Forest,0.848,0.37,0.844,0.741,0.796,0.767,0.903
+XGBoost,0.93,0.201,0.859,0.754,0.837,0.793,0.919
+SVM,0.948,0.205,0.902,0.802,0.925,0.859,0.954
+Baseline: current risk continues,0.913,0.533,0.858,0.891,0.639,0.745,0.945

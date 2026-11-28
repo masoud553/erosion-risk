@@ -1,0 +1,10 @@
+{
+  "risk_thresholds": {
+    "medium": 0.1026,
+    "high": 0.2053,
+    "critical": 0.9674
+  },
+  "consecutive_k": 3,
+  "prediction_window_min": 60,
+  "best_model": "SVM"
+}
